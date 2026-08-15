@@ -1,0 +1,11 @@
+# Local OpenClaw data and secrets
+.env
+*.log
+openclaw.json
+SOUL.md
+MEMORY.md
+memory/
+skills/
+
+# Build and archive output
+*.tmp
